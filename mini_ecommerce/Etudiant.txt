@@ -1,0 +1,17 @@
+Projet de groupe Flutter 3
+Titre du projet : L2M - Mini Application E-commerce
+Classe : SIL2 / RIT2
+Centre : UATM / Gasa Formation Gbegamey
+
+Liste des étudiants du groupe :
+1. AÏNADOU Mondoukpè
+2. LITCHEOU Princesse
+3. AFOUTOU Luc
+4. AFFOGBOLO Mérite 
+
+Fonctionnalités implémentées :
+1. Affichage de la liste des produits avec filtre par catégorie
+2. Consultation du détail d'un produit
+3. Ajout d'un produit au panier (base SQLite)
+4. Gestion du panier : modification quantité, suppression article, vider le panier
+5. Affichage du total et validation d'une commande avec enregistrement en BDD
